@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Онлайн-запис — DentalCare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a href="index.html" class="logo">DentalCare</a>
+        <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="services.html">Послуги</a>
+          <a href="doctors.html">Лікарі</a>
+          <a href="prices.html">Ціни</a>
+          <a href="reviews.html">Відгуки</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contacts.html">Контакти</a>
+        </nav>
+        <a href="booking.html" class="btn btn-primary small">Записатися</a>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container booking-grid">
+        <div class="reveal">
+          <h1 class="section-title">Онлайн-запис</h1>
+          <p>Заповніть форму, і ми зв’яжемося з вами найближчим часом.</p>
+        </div>
+        <form class="booking-form reveal" id="bookingForm">
+          <input type="text" placeholder="Ім’я" required />
+          <input type="tel" placeholder="Телефон" required />
+          <input type="email" placeholder="Email" required />
+          <input type="text" placeholder="Послуга" required />
+          <input type="text" placeholder="Лікар" />
+          <input type="date" required />
+          <input type="time" required />
+          <textarea placeholder="Коментар"></textarea>
+          <button type="submit" class="btn btn-primary">Записатися</button>
+          <p class="form-success" id="formSuccess">✅ Дякуємо! Ми зв’яжемося з вами найближчим часом.</p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>DentalCare</h3>
+          <p>Сучасна стоматологія для всієї родини.</p>
+        </div>
+        <div>
+          <h4>Меню</h4>
+          <a href="services.html">Послуги</a>
+          <a href="doctors.html">Лікарі</a>
+          <a href="contacts.html">Контакти</a>
+        </div>
+        <div>
+          <h4>Контакти</h4>
+          <a href="tel:+380991234567">+38 (099) 123 45 67</a>
+          <a href="mailto:info@dentalcare.ua">info@dentalcare.ua</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
